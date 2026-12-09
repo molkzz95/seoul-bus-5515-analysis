@@ -1,0 +1,11 @@
+# OS / 편집기
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+
+# 데이터 (서울 열린데이터광장에서 내려받기, README 참고)
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.pkl
